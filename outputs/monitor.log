@@ -1,0 +1,43 @@
+09:08:23 INFO Alertas lidos: {'GLAD': 126, 'DETER': 98, 'MapBiomas': 48}
+09:08:32 INFO Alertas lidos: {'GLAD': 126, 'DETER': 98, 'MapBiomas': 48}
+09:08:32 INFO 272 alertas consolidados em 149 eventos
+09:08:32 INFO Created 1 records
+09:08:32 INFO 2025-01: 1 eventos, 15.5 ha (1 prioridade alta)
+09:08:32 INFO Created 1 records
+09:08:32 INFO 2025-02: 1 eventos, 22.3 ha (1 prioridade alta)
+09:08:32 INFO Created 5 records
+09:08:33 INFO 2025-03: 5 eventos, 69.9 ha (2 prioridade alta)
+09:08:33 INFO Created 4 records
+09:08:33 INFO 2025-04: 4 eventos, 43.2 ha (2 prioridade alta)
+09:08:33 INFO Created 8 records
+09:08:33 INFO 2025-05: 8 eventos, 180.7 ha (2 prioridade alta)
+09:08:33 INFO Created 9 records
+09:08:34 INFO 2025-06: 9 eventos, 173.6 ha (2 prioridade alta)
+09:08:34 INFO Created 12 records
+09:08:34 INFO 2025-07: 12 eventos, 152.7 ha (1 prioridade alta)
+09:08:34 INFO Created 32 records
+09:08:34 INFO 2025-08: 32 eventos, 289.9 ha (10 prioridade alta)
+09:08:34 INFO Created 19 records
+09:08:35 INFO 2025-09: 19 eventos, 201.3 ha (3 prioridade alta)
+09:08:35 INFO Created 13 records
+09:08:35 INFO 2025-10: 13 eventos, 106.4 ha (5 prioridade alta)
+09:08:35 INFO Created 4 records
+09:08:35 INFO 2025-11: 4 eventos, 36.3 ha (0 prioridade alta)
+09:08:35 INFO Created 6 records
+09:08:36 INFO 2025-12: 6 eventos, 66.3 ha (3 prioridade alta)
+09:08:36 INFO Ano: 114 eventos, 1358 ha; 63% detectados por mais de uma fonte
+09:08:42 INFO Alertas lidos: {'GLAD': 126, 'DETER': 98, 'MapBiomas': 48}
+09:08:42 INFO 272 alertas consolidados em 149 eventos
+09:08:42 INFO 2025-01: 1 eventos, 15.5 ha (1 prioridade alta)
+09:08:42 INFO 2025-02: 1 eventos, 22.3 ha (1 prioridade alta)
+09:08:43 INFO 2025-03: 5 eventos, 69.9 ha (2 prioridade alta)
+09:08:43 INFO 2025-04: 4 eventos, 43.2 ha (2 prioridade alta)
+09:08:43 INFO 2025-05: 8 eventos, 180.7 ha (2 prioridade alta)
+09:08:44 INFO 2025-06: 9 eventos, 173.6 ha (2 prioridade alta)
+09:08:44 INFO 2025-07: 12 eventos, 152.7 ha (1 prioridade alta)
+09:08:44 INFO 2025-08: 32 eventos, 289.9 ha (10 prioridade alta)
+09:08:44 INFO 2025-09: 19 eventos, 201.3 ha (3 prioridade alta)
+09:08:45 INFO 2025-10: 13 eventos, 106.4 ha (5 prioridade alta)
+09:08:45 INFO 2025-11: 4 eventos, 36.3 ha (0 prioridade alta)
+09:08:46 INFO 2025-12: 6 eventos, 66.3 ha (3 prioridade alta)
+09:08:46 INFO Ano: 114 eventos, 1358 ha; 63% detectados por mais de uma fonte

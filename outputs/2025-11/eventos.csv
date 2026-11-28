@@ -1,0 +1,5 @@
+id_evento,data_deteccao,classe,zona,area_ha,fontes,n_fontes,dist_projeto_km,dist_rodovia_km,prioridade,lat,lon
+EV2511-139,2025-11-07,NAO_CLASSIFICADO,Entorno (10–20 km),3.53,GLAD,1,16.32,9.77,Baixa,-4.04906,-50.67628
+EV2511-140,2025-11-08,CICATRIZ_DE_QUEIMADA,Entorno (10–20 km),13.37,DETER,1,14.49,8.83,Baixa,-3.5703,-50.70188
+EV2511-142,2025-11-26,DESMATAMENTO_CR,Cinturão (0–10 km),4.98,GLAD+MapBiomas,2,0.12,0.63,Média,-3.72311,-50.69531
+EV2511-143,2025-11-28,DESMATAMENTO_CR,Entorno (10–20 km),14.43,DETER+GLAD+MapBiomas,3,11.33,1.62,Baixa,-3.93181,-50.64129

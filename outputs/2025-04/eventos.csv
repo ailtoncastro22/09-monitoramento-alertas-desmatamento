@@ -1,0 +1,5 @@
+id_evento,data_deteccao,classe,zona,area_ha,fontes,n_fontes,dist_projeto_km,dist_rodovia_km,prioridade,lat,lon
+EV2504-014,2025-04-01,DESMATAMENTO_CR,Entorno (10–20 km),3.63,DETER+GLAD+MapBiomas,3,11.55,0.0,Baixa,-3.62305,-50.63741
+EV2504-015,2025-04-12,DESMATAMENTO_CR,Área do projeto,20.16,GLAD+MapBiomas,2,0.0,0.83,Alta,-3.84919,-50.75817
+EV2504-016,2025-04-17,DEGRADACAO,Cinturão (0–10 km),7.91,DETER+GLAD,2,6.49,6.93,Média,-3.7445,-50.62801
+EV2504-017,2025-04-20,DESMATAMENTO_CR,Cinturão (0–10 km),11.48,DETER+GLAD,2,8.28,6.65,Alta,-3.86454,-50.64384

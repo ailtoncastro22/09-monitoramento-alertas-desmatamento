@@ -1,0 +1,2 @@
+id_evento,data_deteccao,classe,zona,area_ha,fontes,n_fontes,dist_projeto_km,dist_rodovia_km,prioridade,lat,lon
+EV2501-001,2025-01-20,DESMATAMENTO_CR,Cinturão (0–10 km),15.48,DETER+GLAD+MapBiomas,3,1.24,1.7,Alta,-3.85919,-50.7103

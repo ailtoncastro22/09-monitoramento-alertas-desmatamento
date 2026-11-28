@@ -1,0 +1,2 @@
+id_evento,data_deteccao,classe,zona,area_ha,fontes,n_fontes,dist_projeto_km,dist_rodovia_km,prioridade,lat,lon
+EV2502-005,2025-02-09,DESMATAMENTO_CR,Área do projeto,22.29,DETER+GLAD+MapBiomas,3,0.0,2.58,Alta,-3.87062,-50.87939

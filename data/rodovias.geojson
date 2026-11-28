@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "rodovias",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nome": "BR-000", "tipo": "federal" }, "geometry": { "type": "LineString", "coordinates": [ [ -50.549548211989517, -4.053003033166708 ], [ -50.738798454824149, -3.854057117504686 ], [ -50.675810777929613, -3.69119342910263 ], [ -50.585833400746587, -3.52831501798513 ] ] } },
+{ "type": "Feature", "properties": { "nome": "Vicinal do Tapiri", "tipo": "vicinal" }, "geometry": { "type": "LineString", "coordinates": [ [ -50.738798454824149, -3.854057117504686 ], [ -50.85588386711683, -3.881225692966544 ] ] } }
+]
+}
