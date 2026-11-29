@@ -56,7 +56,8 @@ def escala_grafica(ax, escala):
     total = next(t for t in [40_000, 20_000, 10_000, 5_000, 2_000, 1_000] if t <= largura * 0.3)
     segs = [0, total / 8, total / 4, total / 2, total]
     x0, y0, alt = xmin + largura * 0.035, ymin + largura * 0.045, largura * 0.0075
-    ax.add_patch(Rectangle((x0 - largura * 0.015, y0 - largura * 0.032), total + largura * 0.05, largura * 0.07,
+    caixa = max(total + largura * 0.05, largura * 0.27)  # cabe a barra e o texto da escala numérica
+    ax.add_patch(Rectangle((x0 - largura * 0.015, y0 - largura * 0.032), caixa, largura * 0.07,
                            facecolor="white", edgecolor="#999", linewidth=0.5, alpha=0.92, zorder=10))
     for i, (a, b) in enumerate(zip(segs[:-1], segs[1:])):
         for linha, cor in [(0, "black" if i % 2 == 0 else "white"), (1, "white" if i % 2 == 0 else "black")]:
@@ -66,7 +67,7 @@ def escala_grafica(ax, escala):
         ax.text(x0 + s, y0 + alt * 2.6, numero(s / 1000, 1 if s % 1000 else 0),
                 ha="center", va="bottom", fontsize=6.5, zorder=11)
     ax.text(x0 + total + largura * 0.018, y0 + alt * 2.6, "km", fontsize=6.5, va="bottom", zorder=11)
-    ax.text(x0 + total / 2, y0 - alt * 1.2, f"Escala 1:{numero(escala)}  (impressão em A4)", ha="center", va="top",
+    ax.text(x0 - largura * 0.015 + caixa / 2, y0 - alt * 1.2, f"Escala 1:{numero(escala)}  (impressão em A4)", ha="center", va="top",
             fontsize=6.5, color="#333", zorder=11)
 
 
