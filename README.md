@@ -1,5 +1,7 @@
 # 🛰️ Monitoramento Automático de Alertas de Desmatamento
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 Pipeline que, todo mês, junta os alertas de desmatamento de **três sistemas de monitoramento** (estilo DETER/INPE, GLAD/GFW e MapBiomas Alerta), elimina as detecções duplicadas e entrega um **relatório pronto para a equipe de campo** de um projeto de conservação/REDD+. O relatório traz mapa, tabela priorizada, coordenadas e KML.
 
 ![Mapa do mês](outputs/2025-08/mapa.png)
