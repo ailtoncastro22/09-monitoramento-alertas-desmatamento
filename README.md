@@ -4,7 +4,7 @@ Pipeline que, todo mês, junta os alertas de desmatamento de **três sistemas de
 
 ![Mapa do mês](outputs/2025-08/mapa.png)
 
-## 🎯 Problema
+## 🎯 Desafio
 Projetos de carbono e áreas protegidas precisam responder rápido a cada novo desmatamento. Na prática, porém:
 - cada sistema publica em **formato, projeção e data diferentes**;
 - o mesmo desmatamento aparece em **2 ou 3 fontes**, com contornos e datas um pouco diferentes, e somar tudo **infla a área**;
