@@ -8,3 +8,13 @@ __pycache__/
 .DS_Store
 Thumbs.db
 ~$*
+
+# Segredos e credenciais (qualquer variante de .env, exceto o exemplo)
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json

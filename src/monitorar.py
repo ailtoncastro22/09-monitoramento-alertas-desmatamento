@@ -12,6 +12,7 @@ Uso:
 import argparse
 import base64
 import logging
+from html import escape
 from pathlib import Path
 
 import geopandas as gpd
@@ -148,10 +149,13 @@ def relatorio_html(ev, periodo, png, destino):
     img = base64.b64encode(png.read_bytes()).decode()
     zona_ha = {z: ev[f"ha_{z}"].sum() for z in ZONAS}
     tabela = ev.sort_values(["prioridade", "area_ha"], key=lambda s: s.map({"Alta": 0, "Média": 1, "Baixa": 2}) if s.name == "prioridade" else -s)
+    # Os campos de texto vêm de feeds externos (DETER/GLAD/MapBiomas): sempre escapar antes de ir para o HTML.
+    e = lambda v: escape(str(v), quote=True)  # noqa: E731
     linhas = "".join(
-        f"<tr class='p{r.prioridade[0]}'><td>{r.id_evento}</td><td>{r.data_deteccao:%d/%m}</td><td>{CLASSES[r.classe][0]}</td>"
-        f"<td>{r.zona}</td><td>{r.area_ha:.1f}</td><td>{r.fontes}</td><td>{r.dist_rodovia_km:.1f}</td>"
-        f"<td>{r.lat:.5f}, {r.lon:.5f}</td><td>{r.prioridade}</td></tr>" for r in tabela.itertuples())
+        f"<tr class='p{e(r.prioridade[:1])}'><td>{e(r.id_evento)}</td><td>{r.data_deteccao:%d/%m}</td>"
+        f"<td>{e(CLASSES[r.classe][0])}</td><td>{e(r.zona)}</td><td>{r.area_ha:.1f}</td><td>{e(r.fontes)}</td>"
+        f"<td>{r.dist_rodovia_km:.1f}</td><td>{r.lat:.5f}, {r.lon:.5f}</td><td>{e(r.prioridade)}</td></tr>"
+        for r in tabela.itertuples())
     kpi = lambda rotulo, valor: f"<div class='kpi'><b>{valor}</b><span>{rotulo}</span></div>"
     html = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Alertas {periodo:%m/%Y}</title>
 <style>body{{font-family:Segoe UI,Arial,sans-serif;max-width:1000px;margin:24px auto;padding:0 16px;color:#222}}
