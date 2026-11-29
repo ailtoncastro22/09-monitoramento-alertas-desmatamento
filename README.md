@@ -6,6 +6,9 @@ Pipeline que, todo mês, junta os alertas de desmatamento de **três sistemas de
 
 ![Mapa do mês](outputs/2025-08/mapa.png)
 
+## 🖥️ Relatório de exemplo
+**[Abrir o relatório de agosto de 2025 →](https://ailtoncastro22.github.io/demos/relatorio_alertas_2025-08.html)**: o boletim mensal completo, com resumo, mapa, eventos priorizados com link das coordenadas e encaminhamentos.
+
 ## 🎯 Desafio
 Projetos de carbono e áreas protegidas precisam responder rápido a cada novo desmatamento. Na prática, porém:
 - cada sistema publica em **formato, projeção e data diferentes**;

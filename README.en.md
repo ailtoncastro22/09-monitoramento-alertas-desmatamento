@@ -6,6 +6,9 @@ Every month, this pipeline gathers deforestation alerts from **three monitoring 
 
 ![Map of the month](outputs/2025-08/mapa.png)
 
+## 🖥️ Sample report
+**[Open the August 2025 report →](https://ailtoncastro22.github.io/demos/relatorio_alertas_2025-08.html?lang=en)** (in English, with a PT/EN switch; the embedded map sheet is in Portuguese): the full monthly bulletin, with summary, map, prioritized events with coordinate links and next steps.
+
 ## 🎯 Challenge
 Carbon projects and protected areas need to respond quickly to every new deforestation event. In practice, however:
 - each system publishes in a **different format, projection and date convention**;
@@ -78,4 +81,4 @@ To run it automatically every month, schedule it in Windows Task Scheduler or `c
 ## 🛠️ Technologies
 Python · GeoPandas · Shapely · pyogrio (KML) · Matplotlib · cartography (A4 layout) · SIRGAS 2000 / UTM · report automation
 
-> The maps, report and code are in Portuguese, the language of the original audience; this page summarizes the project in English.
+> The code and the static charts and maps are in Portuguese, the language of the original audience; the interactive demo can be switched to English, and this page summarizes the project in English.
