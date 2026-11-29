@@ -28,7 +28,12 @@ flowchart LR
 2. **Consolidação:** polígonos que se sobrepõem viram **um único evento**. A data do evento é a da 1ª detecção. A classe vem do DETER, que é a mais detalhada, depois do MapBiomas. Eventos só do GLAD ficam como "perda florestal sem classe".
 3. **Zonas:** a área de cada evento é dividida entre área do projeto, **cinturão de 10 km** (como o *leakage belt* das metodologias REDD+) e entorno de 20 km.
 4. **Priorização:** **alta** quando o evento está dentro do projeto ou tem ≥ 10 ha no cinturão. Para cada evento, calcula também a distância à rodovia e ao limite do projeto.
-5. **Saídas por mês** em `outputs/AAAA-MM/`: `mapa.png`, `eventos.kml` (abre no Google Earth, Avenza e QField), `eventos.csv` e `relatorio.html` (autocontido, pode ir por e-mail). No fim, um `resumo_anual`.
+5. **Saídas por mês** em `outputs/AAAA-MM/`:
+   - `mapa.png`: **prancha A4** no padrão dos relatórios de monitoramento, com grade de coordenadas UTM, escala numérica e gráfica, rosa dos ventos, mapa de localização, área por zona e carimbo (projeção, fontes, período, elaboração);
+   - `relatorio.html`: **boletim mensal** autocontido (pode ir por e-mail ou ser impresso em A4), com resumo em texto, comparação com o mês anterior, área por zona e classe, mapa, tabela priorizada com link das coordenadas e encaminhamentos por prioridade (campo, imagem de alta resolução ou acompanhamento);
+   - `eventos.kml` (abre no Google Earth, Avenza e QField) e `eventos.csv`.
+
+   No fim, um `resumo_anual`. O layout cartográfico fica em `src/cartografia.py`, reaproveitável em outros mapas.
 
 ![Relatório HTML](outputs/relatorio_previa.png)
 
@@ -53,6 +58,7 @@ O fluxo reproduz uma rotina comum no **monitoramento de projetos REDD+** certifi
 | `data/alertas/glad.geojson` | Alertas de perda florestal com nível de confiança, WGS84 |
 | `data/alertas/mapbiomas.geojson` | Alertas validados, WGS84 |
 | `data/area_projeto.geojson`, `data/rodovias.geojson` | Limite do projeto e rodovias |
+| `data/ufs_ibge.geojson` | Limites estaduais do IBGE (API de malhas, qualidade mínima), usados só no mapa de localização |
 
 > ⚠️ **Dados sintéticos** gerados por `src/gerar_dados.py`, imitando o formato de cada sistema. Para usar dados reais:
 > [TerraBrasilis/DETER](https://terrabrasilis.dpi.inpe.br/) · [Global Forest Watch (GLAD/RADD)](https://data.globalforestwatch.org/) · [MapBiomas Alerta](https://alerta.mapbiomas.org/).
@@ -68,4 +74,4 @@ python src/monitorar.py --mes 2025-10 # só um mês
 Para rodar todo mês sozinho, agende no Agendador de Tarefas do Windows ou no `cron`, como no [projeto 06](https://github.com/ailtoncastro22/06-automacao-relatorios).
 
 ## 🛠️ Tecnologias
-Python · GeoPandas · Shapely · pyogrio (KML) · Matplotlib · SIRGAS 2000 / UTM · automação de relatórios
+Python · GeoPandas · Shapely · pyogrio (KML) · Matplotlib · cartografia (layout A4) · SIRGAS 2000 / UTM · automação de relatórios

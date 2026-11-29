@@ -29,6 +29,104 @@
       <SimpleField name="lat" type="double"/>
       <SimpleField name="lon" type="double"/>
     </Schema>
+    <Schema id="eventos.schema">
+      <SimpleField name="id_evento" type="string"/>
+      <SimpleField name="data_deteccao" type="string"/>
+      <SimpleField name="classe" type="string"/>
+      <SimpleField name="zona" type="string"/>
+      <SimpleField name="area_ha" type="double"/>
+      <SimpleField name="fontes" type="string"/>
+      <SimpleField name="n_fontes" type="string"/>
+      <SimpleField name="dist_projeto_km" type="double"/>
+      <SimpleField name="dist_rodovia_km" type="double"/>
+      <SimpleField name="prioridade" type="string"/>
+      <SimpleField name="lat" type="double"/>
+      <SimpleField name="lon" type="double"/>
+    </Schema>
+    <Schema id="eventos.schema">
+      <SimpleField name="id_evento" type="string"/>
+      <SimpleField name="data_deteccao" type="string"/>
+      <SimpleField name="classe" type="string"/>
+      <SimpleField name="zona" type="string"/>
+      <SimpleField name="area_ha" type="double"/>
+      <SimpleField name="fontes" type="string"/>
+      <SimpleField name="n_fontes" type="string"/>
+      <SimpleField name="dist_projeto_km" type="double"/>
+      <SimpleField name="dist_rodovia_km" type="double"/>
+      <SimpleField name="prioridade" type="string"/>
+      <SimpleField name="lat" type="double"/>
+      <SimpleField name="lon" type="double"/>
+    </Schema>
+    <Schema id="eventos.schema">
+      <SimpleField name="id_evento" type="string"/>
+      <SimpleField name="data_deteccao" type="string"/>
+      <SimpleField name="classe" type="string"/>
+      <SimpleField name="zona" type="string"/>
+      <SimpleField name="area_ha" type="double"/>
+      <SimpleField name="fontes" type="string"/>
+      <SimpleField name="n_fontes" type="string"/>
+      <SimpleField name="dist_projeto_km" type="double"/>
+      <SimpleField name="dist_rodovia_km" type="double"/>
+      <SimpleField name="prioridade" type="string"/>
+      <SimpleField name="lat" type="double"/>
+      <SimpleField name="lon" type="double"/>
+    </Schema>
+    <Schema id="eventos.schema">
+      <SimpleField name="id_evento" type="string"/>
+      <SimpleField name="data_deteccao" type="string"/>
+      <SimpleField name="classe" type="string"/>
+      <SimpleField name="zona" type="string"/>
+      <SimpleField name="area_ha" type="double"/>
+      <SimpleField name="fontes" type="string"/>
+      <SimpleField name="n_fontes" type="string"/>
+      <SimpleField name="dist_projeto_km" type="double"/>
+      <SimpleField name="dist_rodovia_km" type="double"/>
+      <SimpleField name="prioridade" type="string"/>
+      <SimpleField name="lat" type="double"/>
+      <SimpleField name="lon" type="double"/>
+    </Schema>
+    <Schema id="eventos.schema">
+      <SimpleField name="id_evento" type="string"/>
+      <SimpleField name="data_deteccao" type="string"/>
+      <SimpleField name="classe" type="string"/>
+      <SimpleField name="zona" type="string"/>
+      <SimpleField name="area_ha" type="double"/>
+      <SimpleField name="fontes" type="string"/>
+      <SimpleField name="n_fontes" type="string"/>
+      <SimpleField name="dist_projeto_km" type="double"/>
+      <SimpleField name="dist_rodovia_km" type="double"/>
+      <SimpleField name="prioridade" type="string"/>
+      <SimpleField name="lat" type="double"/>
+      <SimpleField name="lon" type="double"/>
+    </Schema>
+    <Schema id="eventos.schema">
+      <SimpleField name="id_evento" type="string"/>
+      <SimpleField name="data_deteccao" type="string"/>
+      <SimpleField name="classe" type="string"/>
+      <SimpleField name="zona" type="string"/>
+      <SimpleField name="area_ha" type="double"/>
+      <SimpleField name="fontes" type="string"/>
+      <SimpleField name="n_fontes" type="string"/>
+      <SimpleField name="dist_projeto_km" type="double"/>
+      <SimpleField name="dist_rodovia_km" type="double"/>
+      <SimpleField name="prioridade" type="string"/>
+      <SimpleField name="lat" type="double"/>
+      <SimpleField name="lon" type="double"/>
+    </Schema>
+    <Schema id="eventos.schema">
+      <SimpleField name="id_evento" type="string"/>
+      <SimpleField name="data_deteccao" type="string"/>
+      <SimpleField name="classe" type="string"/>
+      <SimpleField name="zona" type="string"/>
+      <SimpleField name="area_ha" type="double"/>
+      <SimpleField name="fontes" type="string"/>
+      <SimpleField name="n_fontes" type="string"/>
+      <SimpleField name="dist_projeto_km" type="double"/>
+      <SimpleField name="dist_rodovia_km" type="double"/>
+      <SimpleField name="prioridade" type="string"/>
+      <SimpleField name="lat" type="double"/>
+      <SimpleField name="lon" type="double"/>
+    </Schema>
     <Document id="eventos">
       <name>eventos</name>
       <Placemark id="eventos.1">
